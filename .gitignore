@@ -1,0 +1,6 @@
+/docker/romm/library/*
+/docker/romm/snes
+/docker/trek/timeline_exporter
+/pve-granite
+*.gz
+*.zip
